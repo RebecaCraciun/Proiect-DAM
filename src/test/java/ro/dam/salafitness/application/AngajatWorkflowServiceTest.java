@@ -3,6 +3,7 @@ package ro.dam.salafitness.application;
 import jakarta.validation.ConstraintViolationException;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.boot.test.context.SpringBootTest;
 import ro.dam.salafitness.infrastructure.factories.DateAngajatNou;
 import ro.dam.salafitness.domain.model.entity.Angajat;
 import ro.dam.salafitness.domain.model.entity.PontajAngajat;
@@ -25,6 +26,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 /**
  * UC17 Pontaj, UC18 Calcul ore lucrate, UC19 Gestionare angajati, UC20 Plata salarii: RA08, RC03, RC11, RB05.
  */
+@SpringBootTest
 class AngajatWorkflowServiceTest extends AbstractIntegrationTest {
 
     private static final YearMonth OCTOMBRIE = YearMonth.of(2026, 10);

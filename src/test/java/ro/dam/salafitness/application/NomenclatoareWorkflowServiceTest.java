@@ -3,6 +3,7 @@ package ro.dam.salafitness.application;
 import jakarta.validation.ConstraintViolationException;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.boot.test.context.SpringBootTest;
 import ro.dam.salafitness.domain.model.entity.Produs;
 import ro.dam.salafitness.domain.model.entity.TipAbonament;
 import ro.dam.salafitness.domain.model.vo.Bani;
@@ -17,6 +18,7 @@ import static org.junit.jupiter.api.Assertions.assertThrows;
 /**
  * UC21 Gestionare tipuri abonament, UC23 Gestionare produse si stoc: RV07, RV08, RV19, RB06.
  */
+@SpringBootTest
 class NomenclatoareWorkflowServiceTest extends AbstractIntegrationTest {
 
     @Autowired

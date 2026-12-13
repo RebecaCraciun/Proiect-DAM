@@ -3,6 +3,7 @@ package ro.dam.salafitness.application;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.boot.test.context.SpringBootTest;
 import ro.dam.salafitness.domain.model.entity.AccesSala;
 import ro.dam.salafitness.domain.model.entity.Client;
 import ro.dam.salafitness.domain.model.enums.MetodaPlata;
@@ -18,6 +19,7 @@ import static org.junit.jupiter.api.Assertions.assertNotNull;
 /**
  * UC06 Acces in sala (cu UC07 inclus): RA07, RV18.
  */
+@SpringBootTest
 class AccesSalaWorkflowServiceTest extends AbstractIntegrationTest {
 
     @Autowired

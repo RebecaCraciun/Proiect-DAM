@@ -3,6 +3,7 @@ package ro.dam.salafitness.application;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.boot.test.context.SpringBootTest;
 import ro.dam.salafitness.domain.model.entity.Angajat;
 import ro.dam.salafitness.domain.model.entity.ClasaFitness;
 import ro.dam.salafitness.domain.model.entity.Client;
@@ -27,6 +28,7 @@ import static org.junit.jupiter.api.Assertions.assertSame;
 /**
  * UC08, UC09 (cu UC07, UC10), UC11, UC15, UC22: RA01-RA04, RA09, RA12, RC09.
  */
+@SpringBootTest
 class ClasaFitnessWorkflowServiceTest extends AbstractIntegrationTest {
 
     private static final LocalDateTime MAINE_18 = ACUM.plusDays(1).withHour(18);

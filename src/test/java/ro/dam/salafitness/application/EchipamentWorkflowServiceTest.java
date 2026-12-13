@@ -3,6 +3,7 @@ package ro.dam.salafitness.application;
 import jakarta.validation.ConstraintViolationException;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.boot.test.context.SpringBootTest;
 import ro.dam.salafitness.domain.model.entity.Echipament;
 import ro.dam.salafitness.domain.model.entity.MentenantaEchipament;
 import ro.dam.salafitness.domain.model.vo.Bani;
@@ -18,6 +19,7 @@ import static org.junit.jupiter.api.Assertions.assertThrows;
 /**
  * UC24 Gestionare echipamente, UC25 Inregistrare mentenanta: RA10, RV22, RB04.
  */
+@SpringBootTest
 class EchipamentWorkflowServiceTest extends AbstractIntegrationTest {
 
     @Autowired

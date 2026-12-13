@@ -3,6 +3,7 @@ package ro.dam.salafitness.application;
 import jakarta.validation.ConstraintViolationException;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.boot.test.context.SpringBootTest;
 import ro.dam.salafitness.infrastructure.factories.DateClientNou;
 import ro.dam.salafitness.domain.model.entity.AuditLog;
 import ro.dam.salafitness.domain.model.listener.AuditEntitateListener;
@@ -29,6 +30,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 /**
  * UC01, UC02, UC03 (+UC04), UC05, UC13.
  */
+@SpringBootTest
 class ClientWorkflowServiceTest extends AbstractIntegrationTest {
 
     @Autowired

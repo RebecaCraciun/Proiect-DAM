@@ -3,6 +3,7 @@ package ro.dam.salafitness.application;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.boot.test.context.SpringBootTest;
 import ro.dam.salafitness.domain.model.entity.LinieVanzare;
 import ro.dam.salafitness.domain.model.entity.AuditLog;
 import ro.dam.salafitness.domain.model.listener.AuditEntitateListener;
@@ -22,6 +23,7 @@ import static org.junit.jupiter.api.Assertions.assertNotNull;
 /**
  * UC14 Vanzare produse: RV19-RV21, RA11, RA14, RC01, RC02, RC07, RC08.
  */
+@SpringBootTest
 class VanzareWorkflowServiceTest extends AbstractIntegrationTest {
 
     @Autowired

@@ -3,6 +3,7 @@ package ro.dam.salafitness.application;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.boot.test.context.SpringBootTest;
 import ro.dam.salafitness.domain.model.entity.SedintaPT;
 import ro.dam.salafitness.domain.model.enums.StatusSedinta;
 import ro.dam.salafitness.support.AbstractIntegrationTest;
@@ -15,6 +16,7 @@ import static org.junit.jupiter.api.Assertions.assertNotNull;
 /**
  * UC12 Programare sedinta PT, UC16 Finalizare sedinta PT: RA09, RA13, RV17.
  */
+@SpringBootTest
 class SedintaPTWorkflowServiceTest extends AbstractIntegrationTest {
 
     private static final LocalDateTime MAINE_15 = ACUM.plusDays(1).withHour(15);
