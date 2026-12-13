@@ -127,6 +127,7 @@ AbstractRepositoryJPA<T, ID>            ← CRUD cu EntityManager (@Autowired)
 | `EchipamentRepositoryTest` | cascada intervențiilor, operații derivate |
 | `EntityListenersTest` | RC01 / RC02 / RC03 recalculate la `@PrePersist` / `@PreUpdate`; audit CREARE / MODIFICARE / STERGERE; fără date personale |
 | `VanzareRepositoryJPATest` | CRUD-ul depozitului bonus, persist vs merge, operațiile custom |
+| `SchemaPostgresTest` | schema generată de JPA pe PostgreSQL real, în baza separată `sala_fitness_test`; sărit dacă baza lipsește |
 
 Testele de depozit extind `AbstractRepositoryTest`. Aceasta oferă `sincronizeaza()` (flush + clear, pentru ca citirea următoare să vină din baza de date) și interogări native, pentru a verifica valoarea exactă scrisă în coloană.
 
