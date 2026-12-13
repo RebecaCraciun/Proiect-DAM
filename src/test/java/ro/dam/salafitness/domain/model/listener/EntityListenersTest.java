@@ -14,7 +14,7 @@ import ro.dam.salafitness.domain.model.entity.Vanzare;
 import ro.dam.salafitness.domain.model.vo.Bani;
 import ro.dam.salafitness.domain.repository.EchipamentRepository;
 import ro.dam.salafitness.domain.repository.VanzareRepository;
-import ro.dam.salafitness.service.audit.AuditService;
+import ro.dam.salafitness.services.audit.AuditService;
 import ro.dam.salafitness.support.AbstractRepositoryTest;
 
 import java.math.BigDecimal;

@@ -10,10 +10,10 @@ import ro.dam.salafitness.domain.model.entity.RezervareClasa;
 import ro.dam.salafitness.domain.model.enums.RolAngajat;
 import ro.dam.salafitness.domain.model.vo.IntervalOrar;
 import ro.dam.salafitness.domain.repository.ClasaFitnessRepository;
-import ro.dam.salafitness.service.audit.AuditService;
-import ro.dam.salafitness.service.computation.ClaseComputationService;
-import ro.dam.salafitness.service.computation.view.OcupareClasaView;
-import ro.dam.salafitness.service.validation.DomainValidationService;
+import ro.dam.salafitness.services.audit.AuditService;
+import ro.dam.salafitness.services.computation.ClaseComputationService;
+import ro.dam.salafitness.services.computation.view.OcupareClasaView;
+import ro.dam.salafitness.services.validation.DomainValidationService;
 import ro.dam.salafitness.application.ClasaFitnessWorkflowService;
 
 import java.time.Clock;

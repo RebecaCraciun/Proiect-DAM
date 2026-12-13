@@ -6,7 +6,7 @@ import org.springframework.beans.factory.annotation.Autowired;
 import ro.dam.salafitness.domain.model.entity.Echipament;
 import ro.dam.salafitness.domain.model.entity.MentenantaEchipament;
 import ro.dam.salafitness.domain.model.vo.Bani;
-import ro.dam.salafitness.service.audit.AuditService;
+import ro.dam.salafitness.services.audit.AuditService;
 import ro.dam.salafitness.support.AbstractIntegrationTest;
 
 import java.math.BigDecimal;

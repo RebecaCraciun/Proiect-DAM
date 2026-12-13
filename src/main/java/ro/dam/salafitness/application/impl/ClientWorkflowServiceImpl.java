@@ -15,9 +15,9 @@ import ro.dam.salafitness.domain.model.enums.RolAngajat;
 import ro.dam.salafitness.domain.repository.ClientRepository;
 import ro.dam.salafitness.domain.repository.PlataRepository;
 import ro.dam.salafitness.domain.repository.TipAbonamentRepository;
-import ro.dam.salafitness.service.audit.AuditService;
-import ro.dam.salafitness.service.computation.AbonamenteComputationService;
-import ro.dam.salafitness.service.validation.DomainValidationService;
+import ro.dam.salafitness.services.audit.AuditService;
+import ro.dam.salafitness.services.computation.AbonamenteComputationService;
+import ro.dam.salafitness.services.validation.DomainValidationService;
 import ro.dam.salafitness.application.ClientWorkflowService;
 
 import java.time.Clock;

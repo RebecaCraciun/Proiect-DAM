@@ -15,7 +15,7 @@ import ro.dam.salafitness.domain.model.entity.Utilizator;
 import ro.dam.salafitness.domain.model.enums.MetodaPlata;
 import ro.dam.salafitness.domain.model.enums.StatusAbonament;
 import ro.dam.salafitness.domain.model.vo.Bani;
-import ro.dam.salafitness.service.audit.AuditService;
+import ro.dam.salafitness.services.audit.AuditService;
 import ro.dam.salafitness.application.ClientWorkflowService.AchizitieAbonament;
 import ro.dam.salafitness.application.ClientWorkflowService.SituatieClient;
 import ro.dam.salafitness.support.AbstractIntegrationTest;

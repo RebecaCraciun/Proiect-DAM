@@ -13,7 +13,7 @@ import ro.dam.salafitness.domain.model.enums.MetodaPlata;
 import ro.dam.salafitness.domain.model.enums.RolAngajat;
 import ro.dam.salafitness.domain.model.enums.StatusRezervare;
 import ro.dam.salafitness.domain.model.vo.IntervalOrar;
-import ro.dam.salafitness.service.computation.view.OcupareClasaView;
+import ro.dam.salafitness.services.computation.view.OcupareClasaView;
 import ro.dam.salafitness.support.AbstractIntegrationTest;
 
 import java.time.Duration;

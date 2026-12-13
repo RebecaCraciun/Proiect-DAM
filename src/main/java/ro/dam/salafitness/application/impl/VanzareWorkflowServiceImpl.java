@@ -9,8 +9,8 @@ import ro.dam.salafitness.domain.model.entity.Vanzare;
 import ro.dam.salafitness.domain.repository.ClientRepository;
 import ro.dam.salafitness.domain.repository.ProdusRepository;
 import ro.dam.salafitness.domain.repository.VanzareRepository;
-import ro.dam.salafitness.service.audit.AuditService;
-import ro.dam.salafitness.service.validation.DomainValidationService;
+import ro.dam.salafitness.services.audit.AuditService;
+import ro.dam.salafitness.services.validation.DomainValidationService;
 import ro.dam.salafitness.application.VanzareWorkflowService;
 
 import java.util.LinkedHashMap;

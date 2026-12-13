@@ -9,8 +9,8 @@ import ro.dam.salafitness.domain.model.entity.MentenantaEchipament;
 import ro.dam.salafitness.domain.model.enums.RolAngajat;
 import ro.dam.salafitness.domain.model.vo.Bani;
 import ro.dam.salafitness.domain.repository.EchipamentRepository;
-import ro.dam.salafitness.service.audit.AuditService;
-import ro.dam.salafitness.service.validation.DomainValidationService;
+import ro.dam.salafitness.services.audit.AuditService;
+import ro.dam.salafitness.services.validation.DomainValidationService;
 import ro.dam.salafitness.application.EchipamentWorkflowService;
 
 import java.math.BigDecimal;

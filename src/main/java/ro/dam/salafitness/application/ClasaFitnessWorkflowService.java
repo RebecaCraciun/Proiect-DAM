@@ -4,7 +4,7 @@ import ro.dam.salafitness.domain.model.entity.ClasaFitness;
 import ro.dam.salafitness.domain.model.entity.ProgramClasa;
 import ro.dam.salafitness.domain.model.entity.RezervareClasa;
 import ro.dam.salafitness.domain.model.vo.IntervalOrar;
-import ro.dam.salafitness.service.computation.view.OcupareClasaView;
+import ro.dam.salafitness.services.computation.view.OcupareClasaView;
 
 import java.time.LocalDateTime;
 import java.util.List;
