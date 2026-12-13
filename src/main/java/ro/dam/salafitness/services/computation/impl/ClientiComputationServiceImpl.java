@@ -3,7 +3,7 @@ package ro.dam.salafitness.services.computation.impl;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 import ro.dam.salafitness.domain.model.entity.FeedbackClient;
-import ro.dam.salafitness.domain.repository.ClientRepository;
+import ro.dam.salafitness.infrastructure.repositories.ClientRepository;
 import ro.dam.salafitness.services.computation.ClientiComputationService;
 import ro.dam.salafitness.services.computation.view.FeedbackLunarView;
 

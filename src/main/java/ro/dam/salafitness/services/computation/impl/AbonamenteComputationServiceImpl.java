@@ -8,8 +8,8 @@ import ro.dam.salafitness.domain.model.entity.TipAbonament;
 import ro.dam.salafitness.domain.model.enums.StatusAbonament;
 import ro.dam.salafitness.domain.model.vo.Bani;
 import ro.dam.salafitness.domain.model.vo.PerioadaValabilitate;
-import ro.dam.salafitness.domain.repository.ClientRepository;
-import ro.dam.salafitness.domain.repository.TipAbonamentRepository;
+import ro.dam.salafitness.infrastructure.repositories.ClientRepository;
+import ro.dam.salafitness.infrastructure.repositories.TipAbonamentRepository;
 import ro.dam.salafitness.services.computation.AbonamenteComputationService;
 import ro.dam.salafitness.services.computation.view.AbonamentActivView;
 

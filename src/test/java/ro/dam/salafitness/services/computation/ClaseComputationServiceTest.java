@@ -5,7 +5,7 @@ import org.springframework.beans.factory.annotation.Autowired;
 import ro.dam.salafitness.domain.model.entity.ClasaFitness;
 import ro.dam.salafitness.domain.model.entity.ProgramClasa;
 import ro.dam.salafitness.domain.model.vo.IntervalOrar;
-import ro.dam.salafitness.domain.repository.ClasaFitnessRepository;
+import ro.dam.salafitness.infrastructure.repositories.ClasaFitnessRepository;
 import ro.dam.salafitness.services.computation.view.OcupareClasaView;
 import ro.dam.salafitness.support.AbstractIntegrationTest;
 

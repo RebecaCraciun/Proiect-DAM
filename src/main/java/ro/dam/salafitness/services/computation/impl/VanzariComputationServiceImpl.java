@@ -7,8 +7,8 @@ import ro.dam.salafitness.domain.model.entity.LinieVanzare;
 import ro.dam.salafitness.domain.model.entity.Produs;
 import ro.dam.salafitness.domain.model.entity.Vanzare;
 import ro.dam.salafitness.domain.model.vo.Bani;
-import ro.dam.salafitness.domain.repository.PlataRepository;
-import ro.dam.salafitness.domain.repository.VanzareRepository;
+import ro.dam.salafitness.infrastructure.repositories.PlataRepository;
+import ro.dam.salafitness.infrastructure.repositories.VanzareRepository;
 import ro.dam.salafitness.services.computation.VanzariComputationService;
 import ro.dam.salafitness.services.computation.view.VenitLunarView;
 

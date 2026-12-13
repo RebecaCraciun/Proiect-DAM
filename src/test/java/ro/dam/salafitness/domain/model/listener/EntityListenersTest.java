@@ -12,8 +12,8 @@ import ro.dam.salafitness.domain.model.entity.PontajAngajat;
 import ro.dam.salafitness.domain.model.entity.Produs;
 import ro.dam.salafitness.domain.model.entity.Vanzare;
 import ro.dam.salafitness.domain.model.vo.Bani;
-import ro.dam.salafitness.domain.repository.EchipamentRepository;
-import ro.dam.salafitness.domain.repository.VanzareRepository;
+import ro.dam.salafitness.infrastructure.repositories.EchipamentRepository;
+import ro.dam.salafitness.infrastructure.repositories.VanzareRepository;
 import ro.dam.salafitness.services.audit.AuditService;
 import ro.dam.salafitness.support.AbstractRepositoryTest;
 

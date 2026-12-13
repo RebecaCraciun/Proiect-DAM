@@ -4,7 +4,7 @@ import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import ro.dam.salafitness.domain.model.entity.Echipament;
 import ro.dam.salafitness.domain.model.vo.Bani;
-import ro.dam.salafitness.domain.repository.EchipamentRepository;
+import ro.dam.salafitness.infrastructure.repositories.EchipamentRepository;
 import ro.dam.salafitness.services.computation.view.CostMentenantaView;
 import ro.dam.salafitness.support.AbstractIntegrationTest;
 

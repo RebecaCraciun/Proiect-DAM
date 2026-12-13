@@ -4,7 +4,7 @@ import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 import ro.dam.salafitness.domain.model.entity.ClasaFitness;
 import ro.dam.salafitness.domain.model.entity.ProgramClasa;
-import ro.dam.salafitness.domain.repository.ClasaFitnessRepository;
+import ro.dam.salafitness.infrastructure.repositories.ClasaFitnessRepository;
 import ro.dam.salafitness.services.computation.ClaseComputationService;
 import ro.dam.salafitness.services.computation.view.OcupareClasaView;
 

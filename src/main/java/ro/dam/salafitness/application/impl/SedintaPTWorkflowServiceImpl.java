@@ -6,8 +6,8 @@ import ro.dam.salafitness.domain.exception.BusinessRuleException;
 import ro.dam.salafitness.domain.exception.EntitateNegasitaException;
 import ro.dam.salafitness.domain.model.entity.SedintaPT;
 import ro.dam.salafitness.domain.model.enums.StatusSedinta;
-import ro.dam.salafitness.domain.repository.ClientRepository;
-import ro.dam.salafitness.domain.repository.SedintaPTRepository;
+import ro.dam.salafitness.infrastructure.repositories.ClientRepository;
+import ro.dam.salafitness.infrastructure.repositories.SedintaPTRepository;
 import ro.dam.salafitness.services.validation.DomainValidationService;
 import ro.dam.salafitness.application.SedintaPTWorkflowService;
 

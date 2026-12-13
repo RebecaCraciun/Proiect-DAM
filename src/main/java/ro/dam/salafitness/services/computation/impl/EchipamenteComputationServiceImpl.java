@@ -2,7 +2,7 @@ package ro.dam.salafitness.services.computation.impl;
 
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
-import ro.dam.salafitness.domain.repository.EchipamentRepository;
+import ro.dam.salafitness.infrastructure.repositories.EchipamentRepository;
 import ro.dam.salafitness.services.computation.EchipamenteComputationService;
 import ro.dam.salafitness.services.computation.view.CostMentenantaView;
 

@@ -6,7 +6,7 @@ import org.springframework.transaction.annotation.Transactional;
 import ro.dam.salafitness.domain.exception.BusinessRuleException;
 import ro.dam.salafitness.domain.model.entity.Utilizator;
 import ro.dam.salafitness.domain.model.vo.Email;
-import ro.dam.salafitness.domain.repository.UtilizatorRepository;
+import ro.dam.salafitness.infrastructure.repositories.UtilizatorRepository;
 import ro.dam.salafitness.application.AutentificareWorkflowService;
 
 @Service

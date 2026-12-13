@@ -6,8 +6,8 @@ import ro.dam.salafitness.domain.exception.EntitateNegasitaException;
 import ro.dam.salafitness.domain.model.entity.AccesSala;
 import ro.dam.salafitness.domain.model.entity.Client;
 import ro.dam.salafitness.domain.model.entity.Utilizator;
-import ro.dam.salafitness.domain.repository.AccesSalaRepository;
-import ro.dam.salafitness.domain.repository.UtilizatorRepository;
+import ro.dam.salafitness.infrastructure.repositories.AccesSalaRepository;
+import ro.dam.salafitness.infrastructure.repositories.UtilizatorRepository;
 import ro.dam.salafitness.application.AccesSalaWorkflowService;
 
 import java.time.Clock;

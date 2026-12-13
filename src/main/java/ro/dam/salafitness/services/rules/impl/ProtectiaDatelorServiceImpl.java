@@ -5,9 +5,9 @@ import org.springframework.transaction.annotation.Transactional;
 import ro.dam.salafitness.domain.exception.EntitateNegasitaException;
 import ro.dam.salafitness.domain.model.entity.Client;
 import ro.dam.salafitness.domain.model.enums.RolAngajat;
-import ro.dam.salafitness.domain.repository.AngajatRepository;
-import ro.dam.salafitness.domain.repository.ClientRepository;
-import ro.dam.salafitness.domain.repository.TipAngajatRepository;
+import ro.dam.salafitness.infrastructure.repositories.AngajatRepository;
+import ro.dam.salafitness.infrastructure.repositories.ClientRepository;
+import ro.dam.salafitness.infrastructure.repositories.TipAngajatRepository;
 import ro.dam.salafitness.services.audit.AuditService;
 import ro.dam.salafitness.services.rules.ProtectiaDatelorService;
 

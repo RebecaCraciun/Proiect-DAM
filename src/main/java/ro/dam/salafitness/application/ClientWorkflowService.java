@@ -1,6 +1,6 @@
 package ro.dam.salafitness.application;
 
-import ro.dam.salafitness.domain.factory.DateClientNou;
+import ro.dam.salafitness.infrastructure.factories.DateClientNou;
 import ro.dam.salafitness.domain.model.entity.AbonamentClient;
 import ro.dam.salafitness.domain.model.entity.Client;
 import ro.dam.salafitness.domain.model.entity.FeedbackClient;

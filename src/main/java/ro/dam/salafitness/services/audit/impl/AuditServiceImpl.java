@@ -5,7 +5,7 @@ import org.slf4j.LoggerFactory;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 import ro.dam.salafitness.domain.model.entity.AuditLog;
-import ro.dam.salafitness.domain.repository.AuditLogRepository;
+import ro.dam.salafitness.infrastructure.repositories.AuditLogRepository;
 import ro.dam.salafitness.services.audit.AuditService;
 
 import java.time.Clock;

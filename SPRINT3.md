@@ -23,7 +23,7 @@ _Sistem de Management al Sălii de Fitness — modelul de persistență JPA, dep
 | Servicii și fabrici care folosesc depozitele JPA | toate serviciile de workflow, validare, calcul și reguli |
 | Reguli de calcul cu `@EntityListeners` | `CampuriCalculateListener` — `@PrePersist`, `@PreUpdate` (RC01, RC02, RC03) |
 | Reguli de audit cu `@EntityListeners` | `AuditEntitateListener` — `@PostPersist`, `@PostUpdate`, `@PreRemove` (RB04) |
-| **(Bonus)** interfață CRUD `IRepository` | `domain/repository/jpa/IRepository` |
+| **(Bonus)** interfață CRUD `IRepository` | `infrastructure/repositories/jpa/IRepository` |
 | **(Bonus)** `EntityRepositoryJPA` cu `EntityManager` `@Autowired` | `AbstractRepositoryJPA` + `VanzareRepositoryJPA` (agregatul Vânzare) |
 | Teste noi pentru depozite | 7 clase, 29 de teste (vezi 4) |
 | Teste actualizate pentru serviciile de business | `ClientWorkflowServiceTest`, `VanzareWorkflowServiceTest` (auditul pe două niveluri) |

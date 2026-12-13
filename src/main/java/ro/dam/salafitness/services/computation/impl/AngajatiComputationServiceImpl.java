@@ -6,8 +6,8 @@ import ro.dam.salafitness.domain.model.entity.Angajat;
 import ro.dam.salafitness.domain.model.entity.PontajAngajat;
 import ro.dam.salafitness.domain.model.entity.TipAngajat;
 import ro.dam.salafitness.domain.model.vo.Bani;
-import ro.dam.salafitness.domain.repository.AngajatRepository;
-import ro.dam.salafitness.domain.repository.TipAngajatRepository;
+import ro.dam.salafitness.infrastructure.repositories.AngajatRepository;
+import ro.dam.salafitness.infrastructure.repositories.TipAngajatRepository;
 import ro.dam.salafitness.services.computation.AngajatiComputationService;
 import ro.dam.salafitness.services.computation.view.OreLucrateLunarView;
 

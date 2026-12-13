@@ -3,7 +3,7 @@ package ro.dam.salafitness.application;
 import jakarta.validation.ConstraintViolationException;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
-import ro.dam.salafitness.domain.factory.DateAngajatNou;
+import ro.dam.salafitness.infrastructure.factories.DateAngajatNou;
 import ro.dam.salafitness.domain.model.entity.Angajat;
 import ro.dam.salafitness.domain.model.entity.PontajAngajat;
 import ro.dam.salafitness.domain.model.entity.SalariuIstoric;

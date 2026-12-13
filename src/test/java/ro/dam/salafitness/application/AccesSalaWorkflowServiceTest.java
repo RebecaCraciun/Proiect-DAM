@@ -7,7 +7,7 @@ import ro.dam.salafitness.domain.model.entity.AccesSala;
 import ro.dam.salafitness.domain.model.entity.Client;
 import ro.dam.salafitness.domain.model.enums.MetodaPlata;
 import ro.dam.salafitness.domain.model.enums.StatusAcces;
-import ro.dam.salafitness.domain.repository.AccesSalaRepository;
+import ro.dam.salafitness.infrastructure.repositories.AccesSalaRepository;
 import ro.dam.salafitness.support.AbstractIntegrationTest;
 
 import java.time.Duration;
