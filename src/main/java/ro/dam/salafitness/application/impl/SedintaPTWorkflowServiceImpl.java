@@ -1,4 +1,4 @@
-package ro.dam.salafitness.service.workflow.impl;
+package ro.dam.salafitness.application.impl;
 
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
@@ -9,7 +9,7 @@ import ro.dam.salafitness.domain.model.enums.StatusSedinta;
 import ro.dam.salafitness.domain.repository.ClientRepository;
 import ro.dam.salafitness.domain.repository.SedintaPTRepository;
 import ro.dam.salafitness.service.validation.DomainValidationService;
-import ro.dam.salafitness.service.workflow.SedintaPTWorkflowService;
+import ro.dam.salafitness.application.SedintaPTWorkflowService;
 
 import java.time.Clock;
 import java.time.LocalDateTime;

@@ -1,4 +1,4 @@
-package ro.dam.salafitness.service.workflow.impl;
+package ro.dam.salafitness.application.impl;
 
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
@@ -8,7 +8,7 @@ import ro.dam.salafitness.domain.model.entity.Client;
 import ro.dam.salafitness.domain.model.entity.Utilizator;
 import ro.dam.salafitness.domain.repository.AccesSalaRepository;
 import ro.dam.salafitness.domain.repository.UtilizatorRepository;
-import ro.dam.salafitness.service.workflow.AccesSalaWorkflowService;
+import ro.dam.salafitness.application.AccesSalaWorkflowService;
 
 import java.time.Clock;
 import java.time.LocalDateTime;

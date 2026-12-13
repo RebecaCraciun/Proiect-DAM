@@ -1,4 +1,4 @@
-package ro.dam.salafitness.service.workflow.impl;
+package ro.dam.salafitness.application.impl;
 
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
@@ -7,7 +7,7 @@ import ro.dam.salafitness.domain.exception.BusinessRuleException;
 import ro.dam.salafitness.domain.model.entity.Utilizator;
 import ro.dam.salafitness.domain.model.vo.Email;
 import ro.dam.salafitness.domain.repository.UtilizatorRepository;
-import ro.dam.salafitness.service.workflow.AutentificareWorkflowService;
+import ro.dam.salafitness.application.AutentificareWorkflowService;
 
 @Service
 @Transactional(readOnly = true)

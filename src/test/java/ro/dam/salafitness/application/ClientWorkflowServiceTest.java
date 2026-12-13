@@ -1,4 +1,4 @@
-package ro.dam.salafitness.service.workflow;
+package ro.dam.salafitness.application;
 
 import jakarta.validation.ConstraintViolationException;
 import org.junit.jupiter.api.Test;
@@ -16,8 +16,8 @@ import ro.dam.salafitness.domain.model.enums.MetodaPlata;
 import ro.dam.salafitness.domain.model.enums.StatusAbonament;
 import ro.dam.salafitness.domain.model.vo.Bani;
 import ro.dam.salafitness.service.audit.AuditService;
-import ro.dam.salafitness.service.workflow.ClientWorkflowService.AchizitieAbonament;
-import ro.dam.salafitness.service.workflow.ClientWorkflowService.SituatieClient;
+import ro.dam.salafitness.application.ClientWorkflowService.AchizitieAbonament;
+import ro.dam.salafitness.application.ClientWorkflowService.SituatieClient;
 import ro.dam.salafitness.support.AbstractIntegrationTest;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;

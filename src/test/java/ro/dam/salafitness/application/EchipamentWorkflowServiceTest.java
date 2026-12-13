@@ -1,4 +1,4 @@
-package ro.dam.salafitness.service.workflow;
+package ro.dam.salafitness.application;
 
 import jakarta.validation.ConstraintViolationException;
 import org.junit.jupiter.api.Test;

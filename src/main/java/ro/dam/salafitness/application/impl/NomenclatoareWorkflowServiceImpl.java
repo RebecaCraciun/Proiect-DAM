@@ -1,4 +1,4 @@
-package ro.dam.salafitness.service.workflow.impl;
+package ro.dam.salafitness.application.impl;
 
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
@@ -11,7 +11,7 @@ import ro.dam.salafitness.domain.repository.ProdusRepository;
 import ro.dam.salafitness.domain.repository.TipAbonamentRepository;
 import ro.dam.salafitness.service.audit.AuditService;
 import ro.dam.salafitness.service.validation.DomainValidationService;
-import ro.dam.salafitness.service.workflow.NomenclatoareWorkflowService;
+import ro.dam.salafitness.application.NomenclatoareWorkflowService;
 
 import java.math.BigDecimal;
 

@@ -1,4 +1,4 @@
-package ro.dam.salafitness.service.workflow;
+package ro.dam.salafitness.application;
 
 import ro.dam.salafitness.domain.factory.DateClientNou;
 import ro.dam.salafitness.domain.model.entity.AbonamentClient;

@@ -1,4 +1,4 @@
-package ro.dam.salafitness.service.workflow;
+package ro.dam.salafitness.application;
 
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
@@ -11,7 +11,7 @@ import ro.dam.salafitness.domain.model.entity.Vanzare;
 import ro.dam.salafitness.domain.model.vo.Bani;
 import ro.dam.salafitness.domain.repository.VanzareRepository;
 import ro.dam.salafitness.service.audit.AuditService;
-import ro.dam.salafitness.service.workflow.VanzareWorkflowService.LinieComanda;
+import ro.dam.salafitness.application.VanzareWorkflowService.LinieComanda;
 import ro.dam.salafitness.support.AbstractIntegrationTest;
 
 import java.util.List;

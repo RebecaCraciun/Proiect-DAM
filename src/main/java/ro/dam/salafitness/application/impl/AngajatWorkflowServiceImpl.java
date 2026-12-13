@@ -1,4 +1,4 @@
-package ro.dam.salafitness.service.workflow.impl;
+package ro.dam.salafitness.application.impl;
 
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
@@ -14,7 +14,7 @@ import ro.dam.salafitness.domain.repository.AngajatRepository;
 import ro.dam.salafitness.domain.repository.TipAngajatRepository;
 import ro.dam.salafitness.service.audit.AuditService;
 import ro.dam.salafitness.service.validation.DomainValidationService;
-import ro.dam.salafitness.service.workflow.AngajatWorkflowService;
+import ro.dam.salafitness.application.AngajatWorkflowService;
 
 import java.math.BigDecimal;
 import java.time.Clock;
