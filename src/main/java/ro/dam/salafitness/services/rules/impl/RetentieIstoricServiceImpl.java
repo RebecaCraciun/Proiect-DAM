@@ -1,5 +1,7 @@
 package ro.dam.salafitness.services.rules.impl;
 
+import ro.dam.salafitness.domain.model.entity.ClasaFitness;
+import ro.dam.salafitness.domain.model.entity.Echipament;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 import ro.dam.salafitness.domain.exception.BusinessRuleException;
@@ -126,6 +128,30 @@ public class RetentieIstoricServiceImpl implements RetentieIstoricService {
         }
         tipAbonamentRepository.deleteById(idTipAbonament);
         auditService.inregistreaza("STERGERE", "TipAbonament", idTipAbonament, idManager, null);
+    }
+
+    @Override
+    public void stergeEchipament(Integer idEchipament, Integer idManager) {
+        validationService.verificaRol(idManager, RolAngajat.MANAGER, "RB01");
+        Echipament echipament = echipamentRepository.findById(idEchipament)
+                .orElseThrow(() -> new EntitateNegasitaException("Echipament", idEchipament));
+        if (!echipament.getInterventii().isEmpty()) {
+            refuzaDacaExistaIstoric("Echipamentul " + echipament.getDenumire(), List.of("interventii de mentenanta"));
+        }
+        echipamentRepository.delete(echipament);
+        auditService.inregistreaza("STERGERE", "Echipament", idEchipament, idManager, null);
+    }
+
+    @Override
+    public void stergeClasa(Integer idClasa, Integer idManager) {
+        validationService.verificaRol(idManager, RolAngajat.MANAGER, "RB01");
+        ClasaFitness clasa = clasaFitnessRepository.findById(idClasa)
+                .orElseThrow(() -> new EntitateNegasitaException("ClasaFitness", idClasa));
+        if (!clasa.getSesiuni().isEmpty()) {
+            refuzaDacaExistaIstoric("Clasa " + clasa.getDenumire(), List.of("sesiuni programate"));
+        }
+        clasaFitnessRepository.delete(clasa);
+        auditService.inregistreaza("STERGERE", "ClasaFitness", idClasa, idManager, null);
     }
 
     private static void refuzaDacaExistaIstoric(String entitate, List<String> referinte) {

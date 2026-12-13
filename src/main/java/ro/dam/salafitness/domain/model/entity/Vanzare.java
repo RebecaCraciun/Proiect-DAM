@@ -1,5 +1,6 @@
 package ro.dam.salafitness.domain.model.entity;
 
+import com.fasterxml.jackson.annotation.JsonManagedReference;
 import jakarta.persistence.AttributeOverride;
 import jakarta.persistence.CascadeType;
 import jakarta.persistence.Column;
@@ -64,6 +65,7 @@ public class Vanzare implements CuCampuriCalculate, Auditabil {
 
     // RB02: liniile se sterg odata cu vanzarea
     @OneToMany(mappedBy = "vanzare", cascade = CascadeType.ALL, orphanRemoval = true, fetch = FetchType.LAZY)
+    @JsonManagedReference("vanzare-linii")
     private List<LinieVanzare> linii = new ArrayList<>();
 
     protected Vanzare() {

@@ -1,5 +1,7 @@
 package ro.dam.salafitness.domain.model.vo;
 
+import com.fasterxml.jackson.annotation.JsonCreator;
+import com.fasterxml.jackson.annotation.JsonValue;
 import jakarta.persistence.Column;
 import jakarta.persistence.Embeddable;
 import jakarta.validation.constraints.NotBlank;
@@ -28,10 +30,12 @@ public class Email {
         this.adresa = adresa == null ? null : adresa.trim().toLowerCase(Locale.ROOT);
     }
 
+    @JsonCreator(mode = JsonCreator.Mode.DELEGATING)
     public static Email of(String adresa) {
         return new Email(adresa);
     }
 
+    @JsonValue
     public String getAdresa() {
         return adresa;
     }

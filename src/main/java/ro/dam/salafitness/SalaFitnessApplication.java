@@ -4,7 +4,7 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 /**
- * Sistem de Management al Salii de Fitness - Sprint 2: Domain Model &amp; Business Rules.
+ * Sistem de Management al Salii de Fitness - Sprint 4: REST API &amp; Services.
  */
 @SpringBootApplication
 public class SalaFitnessApplication {

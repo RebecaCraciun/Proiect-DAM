@@ -39,4 +39,10 @@ public interface ClientWorkflowService {
 
     /** UC13: RV23 */
     FeedbackClient acordaFeedback(Integer idClient, Integer rating, String comentariu);
+
+    /** Datele de profil le modifica clientul insusi, receptia sau managerul; emailul si parola raman neschimbate. */
+    Client modificaProfil(Integer idClient, DateProfil date, Integer idSolicitant);
+
+    record DateProfil(String nume, String prenume, String telefon, String preferinteFitness, String contactUrgenta) {
+    }
 }

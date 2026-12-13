@@ -70,6 +70,18 @@ public class EchipamentWorkflowServiceImpl implements EchipamentWorkflowService 
         return interventie;
     }
 
+    @Override
+    public Echipament modificaEchipament(Integer idEchipament, String stareUzura, String locatieInSala,
+                                         Integer idAngajat) {
+        validationService.verificaUnulDinRoluri(idAngajat, "UC24", RolAngajat.MANAGER, RolAngajat.TEHNIC);
+        Echipament echipament = echipament(idEchipament);
+        echipament.actualizeazaStare(stareUzura);
+        echipament.muta(locatieInSala);
+        validationService.valideaza(echipament);
+        auditService.inregistreaza("MODIFICARE", "Echipament", idEchipament, idAngajat, stareUzura);
+        return echipament;
+    }
+
     private Echipament echipament(Integer idEchipament) {
         return echipamentRepository.findById(idEchipament)
                 .orElseThrow(() -> new EntitateNegasitaException("Echipament", idEchipament));

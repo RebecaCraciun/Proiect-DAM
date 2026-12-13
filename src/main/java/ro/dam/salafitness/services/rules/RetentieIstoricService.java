@@ -17,4 +17,10 @@ public interface RetentieIstoricService {
 
     /** RB01: refuza daca exista abonamente cumparate de acest tip. */
     void stergeTipAbonament(Integer idTipAbonament, Integer idManager);
+
+    /** RB01: refuza daca echipamentul are interventii de mentenanta. */
+    void stergeEchipament(Integer idEchipament, Integer idManager);
+
+    /** RB01: refuza daca clasa are sesiuni programate. */
+    void stergeClasa(Integer idClasa, Integer idManager);
 }

@@ -94,6 +94,13 @@ public class NomenclatoareWorkflowServiceImpl implements NomenclatoareWorkflowSe
         return produs;
     }
 
+    @Override
+    public Produs modificaProdus(Integer idProdus, String denumire, String categorie, BigDecimal pret,
+                                 Integer idManager) {
+        produs(idProdus).actualizeazaDetalii(denumire, categorie);
+        return modificaPretProdus(idProdus, pret, idManager);
+    }
+
     private Produs produs(Integer idProdus) {
         return produsRepository.findById(idProdus).orElseThrow(() -> new EntitateNegasitaException("Produs", idProdus));
     }

@@ -1,5 +1,6 @@
 package ro.dam.salafitness.domain.model.entity;
 
+import com.fasterxml.jackson.annotation.JsonManagedReference;
 import jakarta.persistence.CascadeType;
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
@@ -52,6 +53,7 @@ public class Echipament {
 
     // RB01: istoricul nu se sterge
     @OneToMany(mappedBy = "echipament", cascade = {CascadeType.PERSIST, CascadeType.MERGE}, fetch = FetchType.LAZY)
+    @JsonManagedReference("echipament-interventii")
     private List<MentenantaEchipament> interventii = new ArrayList<>();
 
     protected Echipament() {

@@ -24,4 +24,7 @@ public interface NomenclatoareWorkflowService {
 
     /** UC23 / RB06: liniile de vanzare existente pastreaza pretul vechi (RC07); doar managerul. */
     Produs modificaPretProdus(Integer idProdus, BigDecimal pretNou, Integer idManager);
+
+    /** UC23 / RB06: denumirea, categoria si pretul; stocul se modifica doar prin receptie sau vanzare. Doar managerul. */
+    Produs modificaProdus(Integer idProdus, String denumire, String categorie, BigDecimal pret, Integer idManager);
 }

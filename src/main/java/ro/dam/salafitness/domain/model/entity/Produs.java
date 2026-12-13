@@ -95,6 +95,11 @@ public class Produs implements Auditabil {
         this.pret = pretNou;
     }
 
+    public void actualizeazaDetalii(String denumire, String categorie) {
+        this.denumire = denumire;
+        this.categorie = categorie;
+    }
+
     public Integer getIdProdus() {
         return idProdus;
     }

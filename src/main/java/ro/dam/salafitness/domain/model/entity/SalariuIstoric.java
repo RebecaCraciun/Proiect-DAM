@@ -1,5 +1,7 @@
 package ro.dam.salafitness.domain.model.entity;
 
+import com.fasterxml.jackson.annotation.JsonBackReference;
+import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.AttributeOverride;
 import jakarta.persistence.Column;
 import jakarta.persistence.Embedded;
@@ -41,6 +43,7 @@ public class SalariuIstoric implements Auditabil {
     @NotNull
     @ManyToOne(fetch = FetchType.LAZY, optional = false)
     @JoinColumn(name = "id_utilizator_angajat", nullable = false)
+    @JsonBackReference("angajat-salarii")
     private Angajat angajat;
 
     /** RV12 / RC11 */
@@ -76,6 +79,7 @@ public class SalariuIstoric implements Auditabil {
     }
 
     /** RB05: o plata "Achitat" are obligatoriu data platii. */
+    @JsonIgnore
     @AssertTrue(message = "O plata achitata trebuie sa aiba data platii")
     public boolean isDataPlatiiConsistenta() {
         return statusPlata != StatusPlataSalariu.ACHITAT || dataPlatii != null;

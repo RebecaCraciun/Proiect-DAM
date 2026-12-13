@@ -1,5 +1,7 @@
 package ro.dam.salafitness.application.impl;
 
+import ro.dam.salafitness.domain.model.vo.ContactUrgenta;
+import ro.dam.salafitness.domain.model.vo.Telefon;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 import ro.dam.salafitness.domain.exception.EntitateNegasitaException;
@@ -112,6 +114,19 @@ public class ClientWorkflowServiceImpl implements ClientWorkflowService {
         // radacina este deja gestionata: flush (nu merge) persista componenta noua prin cascada si ii da id-ul
         clientRepository.flush();
         return feedback;
+    }
+
+    @Override
+    public Client modificaProfil(Integer idClient, DateProfil date, Integer idSolicitant) {
+        if (!idClient.equals(idSolicitant)) {
+            validationService.verificaUnulDinRoluri(idSolicitant, "UC01", RolAngajat.RECEPTIONER, RolAngajat.MANAGER);
+        }
+        Client client = client(idClient);
+        client.actualizeazaDateContact(date.nume(), date.prenume(), Telefon.of(date.telefon()));
+        client.actualizeazaProfil(date.preferinteFitness(), ContactUrgenta.of(date.contactUrgenta()));
+        validationService.valideaza(client);
+        auditService.inregistreaza("MODIFICARE_PROFIL", "Client", idClient, idSolicitant, null);
+        return client;
     }
 
     private Client client(Integer idClient) {

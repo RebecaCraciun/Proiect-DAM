@@ -32,4 +32,7 @@ public interface ClasaFitnessWorkflowService {
 
     /** UC15: RA04 (doar antrenorul titular, doar dupa inceperea sesiunii). */
     RezervareClasa marcheazaPrezenta(Long idProgram, Integer idClient, Integer idAntrenor);
+
+    /** UC22: RA09 (antrenorul nou are rolul "Antrenor"), RA01 (capacitatea nu scade sub rezervarile existente). */
+    ClasaFitness modificaClasa(Integer idClasa, Integer idAntrenor, int capacitateMaxima, Integer idManager);
 }

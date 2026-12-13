@@ -1,5 +1,6 @@
 package ro.dam.salafitness.application.impl;
 
+import ro.dam.salafitness.domain.model.vo.Telefon;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 import ro.dam.salafitness.domain.exception.EntitateNegasitaException;
@@ -111,6 +112,20 @@ public class AngajatWorkflowServiceImpl implements AngajatWorkflowService {
         auditService.inregistreaza("PLATA_SALARIU", "SalariuIstoric", idPlata, idManager,
                 plata.getSumaPlatita() + " pentru " + YearMonth.from(plata.getLunaAn()));
         return plata;
+    }
+
+    @Override
+    public Angajat modificaAngajat(Integer idAngajat, DateAngajat date, Integer idManager) {
+        validationService.verificaRol(idManager, RolAngajat.MANAGER, "UC19");
+        Angajat angajat = angajat(idAngajat);
+        if (date.idTipAngajat() != null && !tipAngajatRepository.existsById(date.idTipAngajat())) {
+            throw new EntitateNegasitaException("TipAngajat", date.idTipAngajat());
+        }
+        angajat.actualizeazaDateContact(date.nume(), date.prenume(), Telefon.of(date.telefon()));
+        angajat.schimbaFunctia(date.idTipAngajat(), date.functie(), date.programLucru());
+        validationService.valideaza(angajat);
+        auditService.inregistreaza("MODIFICARE", "Angajat", idAngajat, idManager, angajat.getFunctie());
+        return angajat;
     }
 
     private Angajat angajat(Integer idAngajat) {

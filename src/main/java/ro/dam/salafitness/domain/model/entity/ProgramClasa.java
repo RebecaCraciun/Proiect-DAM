@@ -1,5 +1,7 @@
 package ro.dam.salafitness.domain.model.entity;
 
+import com.fasterxml.jackson.annotation.JsonManagedReference;
+import com.fasterxml.jackson.annotation.JsonBackReference;
 import jakarta.persistence.CascadeType;
 import jakarta.persistence.Column;
 import jakarta.persistence.Embedded;
@@ -43,6 +45,7 @@ public class ProgramClasa {
     @NotNull
     @ManyToOne(fetch = FetchType.LAZY, optional = false)
     @JoinColumn(name = "id_clasa", nullable = false)
+    @JsonBackReference("clasa-sesiuni")
     private ClasaFitness clasa;
 
     /** RV15 */
@@ -59,6 +62,7 @@ public class ProgramClasa {
 
     // RB01: istoricul nu se sterge
     @OneToMany(mappedBy = "program", cascade = {CascadeType.PERSIST, CascadeType.MERGE}, fetch = FetchType.LAZY)
+    @JsonManagedReference("program-rezervari")
     private List<RezervareClasa> rezervari = new ArrayList<>();
 
     protected ProgramClasa() {

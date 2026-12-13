@@ -42,4 +42,8 @@ public interface ClasaFitnessRepository extends JpaRepository<ClasaFitness, Inte
     @Query("select case when count(r) > 0 then true else false end from RezervareClasa r "
             + "where r.idClient = :idClient")
     boolean existaRezervareClient(@Param("idClient") Integer idClient);
+
+    // UC15: sesiunea cu clasa ei, fara blocare (doar citire)
+    @Query("select p from ProgramClasa p join fetch p.clasa where p.idProgram = :id")
+    Optional<ProgramClasa> findSesiune(@Param("id") Long idProgram);
 }

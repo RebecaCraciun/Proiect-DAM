@@ -1,5 +1,6 @@
 package ro.dam.salafitness.domain.model.entity;
 
+import com.fasterxml.jackson.annotation.JsonManagedReference;
 import jakarta.persistence.AttributeOverride;
 import jakarta.persistence.CascadeType;
 import jakarta.persistence.Column;
@@ -70,10 +71,12 @@ public class Angajat extends Utilizator implements Auditabil {
 
     // RB01: istoricul nu se sterge
     @OneToMany(mappedBy = "angajat", cascade = {CascadeType.PERSIST, CascadeType.MERGE}, fetch = FetchType.LAZY)
+    @JsonManagedReference("angajat-pontaje")
     private List<PontajAngajat> pontaje = new ArrayList<>();
 
     // RB01: istoricul nu se sterge
     @OneToMany(mappedBy = "angajat", cascade = {CascadeType.PERSIST, CascadeType.MERGE}, fetch = FetchType.LAZY)
+    @JsonManagedReference("angajat-salarii")
     private List<SalariuIstoric> salarii = new ArrayList<>();
 
     protected Angajat() {

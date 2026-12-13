@@ -1,5 +1,6 @@
 package ro.dam.salafitness.infrastructure.repositories;
 
+import java.util.List;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.repository.query.Param;
@@ -19,4 +20,8 @@ public interface SedintaPTRepository extends JpaRepository<SedintaPT, Long> {
     boolean existsByIdClient(Integer idClient);
 
     boolean existsByIdAntrenor(Integer idAntrenor);
+
+    // UC12 / UC16: sedintele unui client sau ale unui antrenor
+    @Query("select s from SedintaPT s where s.idClient = :id or s.idAntrenor = :id order by s.dataOra")
+    List<SedintaPT> findAleUtilizatorului(@Param("id") Integer idUtilizator);
 }

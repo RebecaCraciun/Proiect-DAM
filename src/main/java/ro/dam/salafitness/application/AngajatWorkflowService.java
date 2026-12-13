@@ -34,4 +34,11 @@ public interface AngajatWorkflowService {
 
     /** UC20 / RB05: plata devine "Achitat" cu data de azi. */
     SalariuIstoric confirmaPlataSalariu(Integer idAngajat, Long idPlata, Integer idManager);
+
+    /** UC19: date de contact, functie, rol si program; salariul se schimba doar prin modificaSalariu (RC11). */
+    Angajat modificaAngajat(Integer idAngajat, DateAngajat date, Integer idManager);
+
+    record DateAngajat(String nume, String prenume, String telefon, Integer idTipAngajat, String functie,
+                       String programLucru) {
+    }
 }

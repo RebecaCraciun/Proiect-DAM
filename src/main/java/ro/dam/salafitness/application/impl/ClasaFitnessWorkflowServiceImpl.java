@@ -100,6 +100,20 @@ public class ClasaFitnessWorkflowServiceImpl implements ClasaFitnessWorkflowServ
         return sesiune.getClasa().marcheazaPrezenta(idProgram, idClient, idAntrenor, LocalDateTime.now(clock));
     }
 
+    @Override
+    public ClasaFitness modificaClasa(Integer idClasa, Integer idAntrenor, int capacitateMaxima, Integer idManager) {
+        validationService.verificaRol(idManager, RolAngajat.MANAGER, "UC22");
+        validationService.verificaAntrenor(idAntrenor);
+        ClasaFitness clasa = clasaFitnessRepository.findById(idClasa)
+                .orElseThrow(() -> new EntitateNegasitaException("ClasaFitness", idClasa));
+        clasa.schimbaAntrenor(idAntrenor);
+        clasa.modificaCapacitate(capacitateMaxima, LocalDateTime.now(clock));
+        validationService.valideaza(clasa);
+        auditService.inregistreaza("MODIFICARE", "ClasaFitness", idClasa, idManager,
+                "antrenor " + idAntrenor + ", capacitate " + capacitateMaxima);
+        return clasa;
+    }
+
     private ProgramClasa sesiunePentruModificare(Long idProgram) {
         return clasaFitnessRepository.findSesiunePentruRezervare(idProgram)
                 .orElseThrow(() -> new EntitateNegasitaException("ProgramClasa", idProgram));

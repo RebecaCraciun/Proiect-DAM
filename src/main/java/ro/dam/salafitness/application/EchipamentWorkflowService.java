@@ -21,4 +21,7 @@ public interface EchipamentWorkflowService {
     /** UC25: RV22, RA10 (responsabilul are rolul "Tehnic"), RB04 (interventia retine tehnicianul). */
     MentenantaEchipament inregistreazaMentenanta(Integer idEchipament, Integer idTehnician, String descriereProblema,
                                                  BigDecimal cost, String stareNoua);
+
+    /** UC24: starea de uzura si locatia; Manager sau Tehnician. */
+    Echipament modificaEchipament(Integer idEchipament, String stareUzura, String locatieInSala, Integer idAngajat);
 }
