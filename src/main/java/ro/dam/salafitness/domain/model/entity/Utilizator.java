@@ -1,5 +1,6 @@
 package ro.dam.salafitness.domain.model.entity;
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.AttributeOverride;
 import jakarta.persistence.Column;
 import jakarta.persistence.Embedded;
@@ -56,11 +57,13 @@ public abstract class Utilizator {
     /** RV03: se stocheaza doar hash-ul parolei */
     @NotBlank(message = "Parola este obligatorie")
     @Column(name = "parola", nullable = false)
+    @JsonIgnore // RV03: nici hash-ul nu paraseste aplicatia
     private String parola;
 
     @Valid
     @Embedded
     @AttributeOverride(name = "numar", column = @Column(name = "telefon", length = 20))
+    @JsonIgnore // RB07: se expune doar prin ProtectiaDatelorService
     private Telefon telefon;
 
     /** RV04 */

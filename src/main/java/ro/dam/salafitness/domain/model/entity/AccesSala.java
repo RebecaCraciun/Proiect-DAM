@@ -1,5 +1,6 @@
 package ro.dam.salafitness.domain.model.entity;
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
@@ -63,6 +64,7 @@ public class AccesSala {
     }
 
     /** RV18: iesire &ge; intrare sau necompletata. */
+    @JsonIgnore
     @AssertTrue(message = "Ora iesirii nu poate fi inaintea orei intrarii")
     public boolean isIntervalValid() {
         return dataOraIesire == null || dataOraIntrare == null || !dataOraIesire.isBefore(dataOraIntrare);

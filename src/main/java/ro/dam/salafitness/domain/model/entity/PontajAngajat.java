@@ -1,5 +1,7 @@
 package ro.dam.salafitness.domain.model.entity;
 
+import com.fasterxml.jackson.annotation.JsonBackReference;
+import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.FetchType;
@@ -41,6 +43,7 @@ public class PontajAngajat implements CuCampuriCalculate {
     @NotNull
     @ManyToOne(fetch = FetchType.LAZY, optional = false)
     @JoinColumn(name = "id_utilizator_angajat", nullable = false)
+    @JsonBackReference("angajat-pontaje")
     private Angajat angajat;
 
     @NotNull
@@ -65,6 +68,7 @@ public class PontajAngajat implements CuCampuriCalculate {
     }
 
     /** RV11: check-out &ge; check-in sau necompletat. */
+    @JsonIgnore
     @AssertTrue(message = "Check-out-ul nu poate fi inaintea check-in-ului")
     public boolean isIntervalValid() {
         return checkOut == null || checkIn == null || !checkOut.isBefore(checkIn);

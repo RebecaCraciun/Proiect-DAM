@@ -1,5 +1,6 @@
 package ro.dam.salafitness.domain.model.entity;
 
+import com.fasterxml.jackson.annotation.JsonBackReference;
 import jakarta.persistence.AttributeOverride;
 import jakarta.persistence.Column;
 import jakarta.persistence.Embedded;
@@ -34,6 +35,7 @@ public class MentenantaEchipament {
     @NotNull
     @ManyToOne(fetch = FetchType.LAZY, optional = false)
     @JoinColumn(name = "id_echipament", nullable = false)
+    @JsonBackReference("echipament-interventii")
     private Echipament echipament;
 
     @NotNull(message = "Data verificarii este obligatorie")

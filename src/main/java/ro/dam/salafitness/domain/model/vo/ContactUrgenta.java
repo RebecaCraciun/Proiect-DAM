@@ -1,5 +1,7 @@
 package ro.dam.salafitness.domain.model.vo;
 
+import com.fasterxml.jackson.annotation.JsonCreator;
+import com.fasterxml.jackson.annotation.JsonValue;
 import jakarta.persistence.Column;
 import jakarta.persistence.Embeddable;
 import jakarta.validation.constraints.Size;
@@ -25,10 +27,12 @@ public class ContactUrgenta {
         this.detalii = detalii.trim();
     }
 
+    @JsonCreator(mode = JsonCreator.Mode.DELEGATING)
     public static ContactUrgenta of(String detalii) {
         return detalii == null || detalii.isBlank() ? null : new ContactUrgenta(detalii);
     }
 
+    @JsonValue
     public String getDetalii() {
         return detalii;
     }

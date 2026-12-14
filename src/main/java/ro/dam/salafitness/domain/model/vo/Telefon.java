@@ -1,5 +1,7 @@
 package ro.dam.salafitness.domain.model.vo;
 
+import com.fasterxml.jackson.annotation.JsonCreator;
+import com.fasterxml.jackson.annotation.JsonValue;
 import jakarta.persistence.Column;
 import jakarta.persistence.Embeddable;
 import jakarta.validation.constraints.Pattern;
@@ -24,10 +26,12 @@ public class Telefon {
         this.numar = numar == null ? null : numar.replaceAll("[\\s.-]", "");
     }
 
+    @JsonCreator(mode = JsonCreator.Mode.DELEGATING)
     public static Telefon of(String numar) {
         return numar == null || numar.isBlank() ? null : new Telefon(numar);
     }
 
+    @JsonValue
     public String getNumar() {
         return numar;
     }

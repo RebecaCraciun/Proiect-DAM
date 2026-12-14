@@ -1,5 +1,6 @@
 package ro.dam.salafitness.domain.model.entity;
 
+import com.fasterxml.jackson.annotation.JsonBackReference;
 import jakarta.persistence.Column;
 import jakarta.persistence.Embedded;
 import jakarta.persistence.Entity;
@@ -38,6 +39,7 @@ public class AbonamentClient implements Auditabil {
     @NotNull
     @ManyToOne(fetch = FetchType.LAZY, optional = false)
     @JoinColumn(name = "id_utilizator_client", nullable = false)
+    @JsonBackReference("client-abonamente")
     private Client client;
 
     @NotNull(message = "Tipul abonamentului este obligatoriu")

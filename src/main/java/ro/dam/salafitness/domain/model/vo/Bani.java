@@ -1,5 +1,7 @@
 package ro.dam.salafitness.domain.model.vo;
 
+import com.fasterxml.jackson.annotation.JsonCreator;
+import com.fasterxml.jackson.annotation.JsonValue;
 import jakarta.persistence.Column;
 import jakarta.persistence.Embeddable;
 import jakarta.validation.constraints.DecimalMin;
@@ -33,6 +35,7 @@ public class Bani implements Comparable<Bani> {
         this.valoare = Objects.requireNonNull(valoare, "valoare").setScale(2, RoundingMode.HALF_UP);
     }
 
+    @JsonCreator(mode = JsonCreator.Mode.DELEGATING)
     public static Bani of(BigDecimal valoare) {
         return new Bani(valoare);
     }
@@ -57,6 +60,7 @@ public class Bani implements Comparable<Bani> {
         return valoare.signum() < 0;
     }
 
+    @JsonValue
     public BigDecimal getValoare() {
         return valoare;
     }

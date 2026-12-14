@@ -1,5 +1,6 @@
 package ro.dam.salafitness.domain.model.vo;
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.Column;
 import jakarta.persistence.Embeddable;
 import jakarta.validation.constraints.AssertTrue;
@@ -45,6 +46,7 @@ public class PerioadaValabilitate {
     }
 
     /** RV09: data de sfarsit nu poate fi inaintea datei de inceput. */
+    @JsonIgnore
     @AssertTrue(message = "Data de sfarsit nu poate fi inaintea datei de inceput")
     public boolean isIntervalValid() {
         return dataInceput == null || dataSfarsit == null || !dataSfarsit.isBefore(dataInceput);

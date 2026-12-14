@@ -1,5 +1,7 @@
 package ro.dam.salafitness.domain.model.entity;
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
+import com.fasterxml.jackson.annotation.JsonManagedReference;
 import jakarta.persistence.CascadeType;
 import jakarta.persistence.Column;
 import jakarta.persistence.Embedded;
@@ -49,15 +51,18 @@ public class Client extends Utilizator implements Auditabil {
 
     @Valid
     @Embedded
+    @JsonIgnore // RB07: se expune doar prin ProtectiaDatelorService
     private ContactUrgenta contactUrgenta;
 
     // RB01: istoricul nu se sterge
     @OneToMany(mappedBy = "client", cascade = {CascadeType.PERSIST, CascadeType.MERGE}, fetch = FetchType.LAZY)
     @OrderBy("perioada.dataInceput ASC")
+    @JsonManagedReference("client-abonamente")
     private List<AbonamentClient> abonamente = new ArrayList<>();
 
     /** RB02: stergerea clientului ii sterge recenziile */
     @OneToMany(mappedBy = "client", cascade = CascadeType.ALL, orphanRemoval = true, fetch = FetchType.LAZY)
+    @JsonManagedReference("client-feedback")
     private List<FeedbackClient> feedbackuri = new ArrayList<>();
 
     protected Client() {

@@ -23,7 +23,7 @@ _Sistem de Management al Sălii de Fitness — modelul de persistență JPA, dep
 | Servicii și fabrici care folosesc depozitele JPA | toate serviciile de workflow, validare, calcul și reguli |
 | Reguli de calcul cu `@EntityListeners` | `CampuriCalculateListener` — `@PrePersist`, `@PreUpdate` (RC01, RC02, RC03) |
 | Reguli de audit cu `@EntityListeners` | `AuditEntitateListener` — `@PostPersist`, `@PostUpdate`, `@PreRemove` (RB04) |
-| **(Bonus)** interfață CRUD `IRepository` | `domain/repository/jpa/IRepository` |
+| **(Bonus)** interfață CRUD `IRepository` | `infrastructure/repositories/jpa/IRepository` |
 | **(Bonus)** `EntityRepositoryJPA` cu `EntityManager` `@Autowired` | `AbstractRepositoryJPA` + `VanzareRepositoryJPA` (agregatul Vânzare) |
 | Teste noi pentru depozite | 7 clase, 29 de teste (vezi 4) |
 | Teste actualizate pentru serviciile de business | `ClientWorkflowServiceTest`, `VanzareWorkflowServiceTest` (auditul pe două niveluri) |
@@ -127,6 +127,7 @@ AbstractRepositoryJPA<T, ID>            ← CRUD cu EntityManager (@Autowired)
 | `EchipamentRepositoryTest` | cascada intervențiilor, operații derivate |
 | `EntityListenersTest` | RC01 / RC02 / RC03 recalculate la `@PrePersist` / `@PreUpdate`; audit CREARE / MODIFICARE / STERGERE; fără date personale |
 | `VanzareRepositoryJPATest` | CRUD-ul depozitului bonus, persist vs merge, operațiile custom |
+| `SchemaPostgresTest` | schema generată de JPA pe PostgreSQL real, în baza separată `sala_fitness_test`; sărit dacă baza lipsește |
 
 Testele de depozit extind `AbstractRepositoryTest`. Aceasta oferă `sincronizeaza()` (flush + clear, pentru ca citirea următoare să vină din baza de date) și interogări native, pentru a verifica valoarea exactă scrisă în coloană.
 

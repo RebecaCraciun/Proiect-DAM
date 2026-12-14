@@ -1,5 +1,6 @@
 package ro.dam.salafitness.domain.model.vo;
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.Column;
 import jakarta.persistence.Embeddable;
 import jakarta.validation.constraints.AssertTrue;
@@ -36,6 +37,7 @@ public class IntervalOrar {
     }
 
     /** RV15: ora de sfarsit este strict dupa ora de inceput. */
+    @JsonIgnore
     @AssertTrue(message = "Ora de sfarsit trebuie sa fie dupa ora de inceput")
     public boolean isIntervalValid() {
         return inceput == null || sfarsit == null || sfarsit.isAfter(inceput);

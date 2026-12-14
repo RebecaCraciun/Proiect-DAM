@@ -21,7 +21,7 @@ import java.time.ZoneId;
 @EnableTransactionManagement
 @EnableScheduling
 @EntityScan(basePackages = "ro.dam.salafitness.domain.model")
-@EnableJpaRepositories(basePackages = "ro.dam.salafitness.domain.repository")
+@EnableJpaRepositories(basePackages = "ro.dam.salafitness.infrastructure.repositories")
 public class SalaFitnessConfig {
 
     public static final ZoneId FUS_ORAR = ZoneId.of("Europe/Bucharest");
